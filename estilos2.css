@@ -1,0 +1,59 @@
+.contenedor-formulario {
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+    width: 550px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+.encabezado-gris {
+    background-color: #5d6d7e;
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.cuerpo-pad {
+    padding: 20px;
+}
+
+.campo-entrada {
+    margin-bottom: 15px;
+}
+
+.campo-entrada label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.campo-entrada input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #bdc3c7;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.fila-doble {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.columna-50 {
+    flex: 1;
+}
+
+.boton-azul-gris {
+    background-color: #5d6d7e;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 2px;
+}
